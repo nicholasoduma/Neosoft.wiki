@@ -3,6 +3,8 @@
 ## Long term statement:
 Goals? Where did Idea come from? Purpose,values, mission?
 
+We are Neosoft a company dedicated to developing technology that helps with learning and furthering careers. Our goals for this company are to expand and 
+
 ## External Opportunities that exist
 example: collaborations / fundings/ meetings
 
