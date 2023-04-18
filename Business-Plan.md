@@ -3,7 +3,7 @@
 ## Long term statement:
 Goals? Where did Idea come from? Purpose,values, mission?
 
-We are Neosoft a company dedicated to developing technology that helps with learning and furthering careers. Our goals for this company are to expand and develop cutting-edge learning equipment. We have created VR learning tools for people in Medicine and Architecture. We believe that learning and developing skills can go far beyond just the classroom and can now be practiced at home. things that were impossible before. Doing surgery in your living room or studying the human body while actively looking inside the human body.
+We are Neosoft, a company dedicated to developing technology that helps with learning and furthering careers. Our goals for this company are to expand and develop cutting-edge learning equipment. We have created VR learning tools for people in Medicine and Architecture. We believe that learning and developing skills can go far beyond just the classroom and can now be practiced at home, things that were impossible before. Doing surgery in your living room or studying the human body while actively looking inside the human body.
 
 ## External Opportunities that exist
 example: collaborations / fundings/ meetings
