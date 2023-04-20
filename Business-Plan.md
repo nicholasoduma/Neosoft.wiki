@@ -7,7 +7,7 @@ We are Neosoft, a company dedicated to developing technology that helps with lea
 
 ## External Opportunities that exist
 example: collaborations/fundings/ meetings
-(We have organized a co-developmental deal with another company named [Medtronic](https://www.medtronic.com/us-en/index.html) which is known for having various medical devices for healthcare)
+We have organized a co-developmental deal with another company named [Medtronic](https://www.medtronic.com/us-en/index.html) which is known for having various medical devices for healthcare. We plan to work on various joint projects of product development within the medical field to accelerate our new product line. Our partnership with Medtronic allows us to combine our resources to create innovative products to exceed customer expectations and also gain valuable knowledge, experience, and technology to our company.
 we presented our product at many medical schools and have presented at many technology conferences 
 
 ## Teams
