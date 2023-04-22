@@ -1,6 +1,8 @@
 ## Core Values - 
 Give core values of company answering questions: How do you want to be thought off? What are the details of the core values of the company?
 
+We at Neosoft want to be known by our innovation and our ability to develop new solutions to make life easier for our customers. We also want everyone to know that we are indeed transparent in our company and that we take responsibility for any of our mistakes and will always look to make improvements when needed.
+
 
 
 ##  Motivation  
