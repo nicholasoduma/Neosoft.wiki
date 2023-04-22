@@ -5,11 +5,11 @@ We at Neosoft want to be known by our innovation and our ability to develop new 
 
 Innovative: Thinking ahead as to what medical devices can save mankind
 
-Transparency:
+Transparency: Honesty and Openness is the way to run an efficient company 
 
 Education: At Neosoft we believe that education is our future
 
-Efficiency:
+Efficiency: Our capability is never lacking it exceeds all
 
 Considerate: Satisfaction is always sought after in our clients
 
