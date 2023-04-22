@@ -11,7 +11,9 @@ We have organized a co-developmental deal with another company named [Medtronic]
 we presented our product at many medical schools and have presented at many technology conferences 
 
 ## Teams
-![](https://www.canva.com/design/DAFg3eTqe40/pefqxhz4GIlnFxyleYk_ew/view?utm_content=DAFg3eTqe40&utm_campaign=celebratory_first_publish&utm_medium=link&utm_source=celebratory_first_publish) Bio for each person
+ bio for each person
+![rebecca](https://www.canva.com/design/DAFg3eTqe40/pefqxhz4GIlnFxyleYk_ew/view?utm_content=DAFg3eTqe40&utm_campaign=celebratory_first_publish&utm_medium=link&utm_source=celebratory_first_publish)Rebecca Martinez is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings 
+
 
 ## Strategy
 Case study of potential competitor 
