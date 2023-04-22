@@ -11,8 +11,8 @@ We have organized a co-developmental deal with another company named [Medtronic]
 we presented our product at many medical schools and have presented at many technology conferences 
 
 ## Teams
- bio for each person
-### Rebecca Martinez is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings. 
+## bio for each person
+Rebecca Martinez is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings. 
 
 
 ## Strategy
