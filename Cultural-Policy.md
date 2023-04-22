@@ -7,7 +7,7 @@ Innovative: Thinking ahead as to what medical devices can save mankind
 
 Transparency:
 
-Education:
+Education: At Neosoft we believe that education is our future
 
 Efficiency:
 
