@@ -17,8 +17,7 @@ Considerate: Satisfaction is always sought after in our clients
 ##  Motivation  
 Give an understanding of the desired company culture by answering: What do you love? What do you fear?
 
-We Love to be able to create for our customers and make their lives more convenient. In addition, we love having a safe and non-judgmental environment to work in. Our employees' mental health is very important to us. We would hate for our company to cause any damage to anyone. Whether it be people within the company or our customers.
-
+We Love to be able to create for our customers and make their lives more convenient. In addition, we love having a safe and non-judgmental environment to work in. Our employees' mental health is very important to us. We would hate for our company to cause any damage to anyone. Whether it be people within the company or our customers. Here at Neosoft, we are dedicated to making the best for our customers. we enjoy bringing joy and innovation to classrooms. we hope Having these extra tools to learn and grow will inspire more people to further their education and be more motivated to study.
 
 ## Summary  
 Neosoft Company Culture Summary
