@@ -11,7 +11,7 @@ Education: At Neosoft we believe that education is our future
 
 Efficiency:
 
-Considerate:
+Considerate: Satisfaction is always sought after in our clients
 
 
 ##  Motivation  
