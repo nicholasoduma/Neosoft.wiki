@@ -1,7 +1,7 @@
 ## Core Values - 
 Give core values of company answering questions: How do you want to be thought off? What are the details of the core values of the company?
 
-We at Neosoft want to be known by our innovation and our ability to develop new solutions to make life easier for our customers. We also want everyone to know that we are indeed transparent in our company and that we take responsibility for any of our mistakes and will always look to make improvements when needed. 
+We at Neosoft want to be known by our innovation and our ability to develop new solutions to make life easier for our customers. We also want everyone to know that we are indeed transparent in our company, take responsibility for any of our mistakes, and always look to make improvements when needed. 
 
 Innovative: Thinking ahead as to what medical devices can save mankind
 
@@ -17,7 +17,7 @@ Considerate: Satisfaction is always sought after in our clients
 ##  Motivation  
 Give an understanding of the desired company culture by answering: What do you love? What do you fear?
 
-We Love to be able to create for our customers and make their lives more convenient.  
+We Love to be able to create for our customers and make their lives more convenient. In addition, we love having a safe and non-judgmental environment to work in. Our employees' mental health is very important to us. We would hate for our company to cause any damage to anyone. Whether it be people within the company or our customers.
 
 
 ## Summary  
