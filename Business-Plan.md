@@ -11,7 +11,7 @@ We have organized a co-developmental deal with another company named [Medtronic]
 we presented our product at many medical schools and have presented at many technology conferences 
 
 ## Teams
-Bio for each person
+![](https://www.canva.com/design/DAFg3eTqe40/pefqxhz4GIlnFxyleYk_ew/view?utm_content=DAFg3eTqe40&utm_campaign=celebratory_first_publish&utm_medium=link&utm_source=celebratory_first_publish) Bio for each person
 
 ## Strategy
 Case study of potential competitor 
