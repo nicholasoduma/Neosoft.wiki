@@ -16,7 +16,7 @@ Considerate: Satisfaction is always sought after in our clients
 
 ##  Motivation  
 Give an understanding of the desired company culture by answering: What do you love? What do you fear?
-
+We Love to be able to create for our customers and make their lives more convenient.  
 
 
 ## Summary  
