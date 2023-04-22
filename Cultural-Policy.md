@@ -21,3 +21,9 @@ Give an understanding of the desired company culture by answering: What do you l
 
 ## Summary  
 6 words or less about the company culture
+Neosoft Core Values
+1)innovation
+2)transparency
+3)education
+4)efficiency
+5)consideration
