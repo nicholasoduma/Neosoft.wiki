@@ -12,10 +12,11 @@ we presented our product at many medical schools and have presented at many tech
 
 ## Teams
  bio for each person
-![rebecca](https://www.canva.com/design/DAFg3eTqe40/pefqxhz4GIlnFxyleYk_ew/view?utm_content=DAFg3eTqe40&utm_campaign=celebratory_first_publish&utm_medium=link&utm_source=celebratory_first_publish)Rebecca Martinez is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings 
+Rebecca Martinez is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings. 
 
 
 ## Strategy
-Case study of potential competitor 
+Case study of a potential competitor 
 
-## 6 word slogan
+##6-word slogan
+neo soft the future of learning technology
