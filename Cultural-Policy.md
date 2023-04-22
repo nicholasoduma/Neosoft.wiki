@@ -3,7 +3,11 @@ Give core values of company answering questions: How do you want to be thought o
 
 We at Neosoft want to be known by our innovation and our ability to develop new solutions to make life easier for our customers. We also want everyone to know that we are indeed transparent in our company and that we take responsibility for any of our mistakes and will always look to make improvements when needed. 
 
+Innovative:
 
+Transparency:
+
+Education:
 
 ##  Motivation  
 Give an understanding of the desired company culture by answering: What do you love? What do you fear?
