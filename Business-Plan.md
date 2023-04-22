@@ -16,7 +16,7 @@ Rebecca Martinez is currently a second-year student at Cal State East Bay. She i
 Wahid Moyosore, a rising star in the world of technology, is a full time student majoring in computer science with passion of solving real world problems using technology. With many skills in data management, and marketing, he brings a strong technical background and a drive for innovation as chief data officer of Neosoft in order to stay proficient in the ever evolving landscape of technology.
 
 Nick Oduma is a full time student majoring in Computer Science with a minor in Mathematics. Has a good background in research and business initiatives.
-![2788C58E-F536-41F2-83EA-BAF5CA98CF57](https://user-images.githubusercontent.com/76512321/233811892-863852da-cd41-464f-953c-6efed0168c91.jpeg)
+
 
 
 Jonathan Chen majors in Computer Science. He is the chief global officer which oversees and is responsible for leading the planning and execution of strategic internationalization initiatives.
