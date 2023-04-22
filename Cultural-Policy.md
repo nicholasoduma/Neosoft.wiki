@@ -22,5 +22,8 @@ Give an understanding of the desired company culture by answering: What do you l
 ## Summary  
 6 words or less about the company culture
 
+
+Forward-thinking Transparent Growth-Focused Innovative Dynamic 
+
 Neosoft Company Culture Summary
 
