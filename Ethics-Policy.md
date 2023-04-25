@@ -2,7 +2,7 @@
 
 - Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
 
-1. Anticorruption Policy:
+1. Anticorruption Policy: This policy is followed to promote transparency, accountability and integrity and punish corrupt behavior to ensure that resources are used for intended purpose and not private gain.
 
 
 2. Ethical Leadership: 
@@ -13,7 +13,7 @@
 
 5. Innovative production
 
-6. Confidentiality and Privacy 
+6. Confidentiality and Privacy: Our company protects personal and private information of each and every customer from being disclosed such as, personal data and financial information. Being a company for the medical field, this is one of the most important policies that we follow.
 
 ## Board
 
