@@ -3,7 +3,9 @@
 - Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
 
 1.Anticorruption Policy:
+
 2.Ethical Leadership
+
 3. Non-discrimination Policy
 
 ## Board
