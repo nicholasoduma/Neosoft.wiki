@@ -18,3 +18,9 @@
 ## Board
 
 - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
+
+Geoff Martha - CEO of Medtronic
+
+Anurag Jain - CEO of Access Heathcare
+
+April Koh - Co founder/ CEO of Spring Health
