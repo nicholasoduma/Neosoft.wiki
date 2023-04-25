@@ -5,10 +5,13 @@
 1. Anticorruption Policy:
 
 
-2. Ethical Leadership
+2. Ethical Leadership: 
 
 
-3. Non-discrimination Policy
+3. Non-discrimination Policy: 
+4. Health and safety:
+5. Innovative production
+6. Confidentiality and Privacy 
 
 ## Board
 
