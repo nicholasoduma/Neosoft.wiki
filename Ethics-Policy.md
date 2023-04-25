@@ -5,13 +5,13 @@
 1. Anticorruption Policy: This policy is followed to promote transparency, accountability and integrity and punish corrupt behavior to ensure that resources are used for intended purpose and not private gain.
 
 
-2. Ethical Leadership: 
+2. Ethical Leadership:  Building a healthy Neosoft community and work environment. Respecting others ideas and encouraging creative brainstorming. Answer whatever questions Neosoft consumers have about our Medical Products.
 
 3. Non-discrimination Policy: 
 
 4. Health and safety:
 
-5. Innovative production
+5. Innovative production: Constantly updating our products to keep up the production. Doing research to keep our Medical devices relevant to avoid "going out of fashion". Asking for feedback on what we can do as a company to continue improving our products.  
 
 6. Confidentiality and Privacy: Our company protects personal and private information of each and every customer from being disclosed such as, personal data and financial information. Being a company for the medical field, this is one of the most important policies that we follow.
 
