@@ -25,5 +25,6 @@ Jonathan Chen majors in Computer Science. He is the chief global officer which o
 ## Strategy
 Case study of a potential competitor 
 
-##6-word slogan
+
+## 6-word slogan
 neo soft the future of learning technology
