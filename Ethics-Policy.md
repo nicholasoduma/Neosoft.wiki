@@ -19,8 +19,10 @@
 
 - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
 
-Geoff Martha - CEO of Medtronic
+### Geoff Martha - CEO of Medtronic
+Geoff Marth, the CEO of Medtronic is a leader that comes to mind of someone we'd like to have on our board. Not only is he the global leader of health technology, but he has also delivered as one of the most innovative and driven executives known from all over the world. Neosoft will benefit mostly from leaders like Martha who brings high levels of innovation for new healthcare technology.
 
-Anurag Jain - CEO of Access Heathcare
+### Anurag Jain - CEO of Access Healthcare
+Anurag Jain is another influential leader in the healthcare field. The CEO of Access Healthcare also has an extensive background in information technology and business process. He would be a very good asset to our board because of his expertise in pioneering technology and leading organizations. 
 
-April Koh - Co founder/ CEO of Spring Health
+### April Koh - Co founder/ CEO of Spring Health
