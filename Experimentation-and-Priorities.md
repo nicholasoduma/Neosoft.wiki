@@ -4,3 +4,21 @@ prototype: We will 3D print our model and use multiple programming languages and
  
 
 We will go to different medical schools as presenters with our prototype and have demonstrations. We will have some students test it and give us feedback on a survey that we provide.
+
+Which will have
+
+1) How much our product will help you from 1-10?
+
+2) Would you use this product?
+
+3) Would you recommend it to your friends?
+
+4) Would you make any changes?
+
+5) Would you change anything about our product?
+
+6) How often would you use this product?
+
+
+
+
