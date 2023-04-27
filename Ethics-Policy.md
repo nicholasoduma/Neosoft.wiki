@@ -7,9 +7,9 @@
 
 2. Ethical Leadership:  Building a healthy Neosoft community and work environment. Respecting others ideas and encouraging creative brainstorming. Answer whatever questions Neosoft consumers have about our Medical Products.
 
-3. Non-discrimination Policy: 
+3. Non-discrimination Policy: A healthy community is important to Neosoft. The first step to a healthy community is no discrimination. We encourage our employees to make everyone feel welcome and safe in the work environment.
 
-4. Health and safety:
+4. Health and safety: Keeping our work environment safe by using procedures and taking caution in order to ensure this. Proper training will be had and all employees must help to the best of their ability to prevent accidents. We have procedures in-order to prevent and clean up accidents to minimize damage.
 
 5. Innovative production: Constantly updating our products to keep up the production. Doing research to keep our Medical devices relevant to avoid "going out of fashion". Asking for feedback on what we can do as a company to continue improving our products.  
 
