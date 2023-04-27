@@ -26,3 +26,5 @@ Geoff Marth, the CEO of Medtronic is a leader that comes to mind of someone we'd
 Anurag Jain is another influential leader in the healthcare field. The CEO of Access Healthcare also has an extensive background in information technology and business process. He would be a very good asset to our board because of his expertise in pioneering technology and leading organizations. 
 
 ### April Koh - Co founder/ CEO of Spring Health
+Our company would benefit greatly with April Koh on our board. She has been the CEO of the mental health solution Spring Health since 2016. 
+We appreciate her for her passion about results and her commitment to all of her teams and her ability to connect with her colleagues. Being a good business leader, she is also very good at product management and approaching problems with data thus making her someone very helpful to work with. 
