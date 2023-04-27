@@ -12,8 +12,6 @@ we presented our product at many medical schools and have presented at many tech
 
 ## Teams (bio for each person)
 Rebecca Martinez is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings. 
-![image](https://github.com/nicholasoduma/Neosoft/files/11348012/Untitled.design.pdf)
-
 
 Wahid Moyosore, a rising star in the world of technology, is a full time student majoring in computer science with passion of solving real world problems using technology. With many skills in data management, and marketing, he brings a strong technical background and a drive for innovation as chief data officer of Neosoft in order to stay proficient in the ever evolving landscape of technology.
 
