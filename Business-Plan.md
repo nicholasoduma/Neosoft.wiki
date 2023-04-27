@@ -1,9 +1,14 @@
 # Company Name: Neosoft
 
-## Long term statement:
-Goals? Where did Idea come from? Purpose,values, mission?
+## Long term statement
 
-We are Neosoft, a company dedicated to developing technology that helps with learning and furthering careers. Our goals for this company are to expand and develop cutting-edge learning equipment. We have created VR learning tools for people in Medicine and Architecture. We believe that learning and developing skills can go far beyond just the classroom and can now be practiced at home, things that were impossible before. Doing surgery in your living room or studying the human body while actively looking inside the human body. Our Idea of Neosoft came from being able to talk to other upcoming smaller companies that were presenting their product at the International Consumer Electronics Show that took place in Las Vegas in January of 2023. The show had many different companies that had their own unique styles targeting different niches of Mixed, Augmented, and Virtual Reality production. This business startup has great value and impact because we are creating a line of products that provides an immersive and interactive learning environment for both medical students and healthcare professionals all over the world. With Virtual and Augmented reality, students can practice surgeries, discover various medical conditions, and learn about human anatomy in a safe and realistic environment.
+### Our Goal
+
+We are Neosoft, a company dedicated to developing technology that helps with learning and furthering careers. Our goals for this company are to expand and develop cutting-edge learning equipment. We have created VR learning tools for people in Medicine and Architecture. We believe that learning and developing skills can go far beyond just the classroom and can now be practiced at home, things that were impossible before. Doing surgery in your living room or studying the human body while actively looking inside the human body. 
+### Our Idea
+Our Idea of Neosoft came from being able to talk to other upcoming smaller companies that were presenting their product at the International Consumer Electronics Show that took place in Las Vegas in January of 2023. The show had many different companies that had their own unique styles targeting different niches of Mixed, Augmented, and Virtual Reality production. 
+### Our Impact
+This business startup has great value and impact because we are creating a line of products that provides an immersive and interactive learning environment for both medical students and healthcare professionals all over the world. With Virtual and Augmented reality, students can practice surgeries, discover various medical conditions, and learn about human anatomy in a safe and realistic environment.
 
 ## External Opportunities that exist
 example: collaborations/fundings/ meetings
@@ -26,7 +31,6 @@ Nick Oduma is a full-time student majoring in Computer Science with a minor in M
 Jonathan Chen majors in Computer Science. He is the chief global officer who oversees and is responsible for leading the planning and execution of strategic internationalization initiatives.
 
 ## Strategy
-Case study of a potential competitor
 
 In the next 3 to 5 years, Neosoft plans to grow above our competitor Biofourmis. We plan to achieve this by signing on 200 new clients by year 5, and increasing production by buying 3 new warehouses in the next 3 years, in addition to increasing our revenue by 200k each year. Our company differs from our competitors by going beyond traditional AI solutions by investing in more advanced development of algorithms. Our team is always coming up with new products in order to improve our customers educational experience. We have expert teams working on making our products better and more innovative.
 
