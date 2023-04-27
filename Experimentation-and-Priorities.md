@@ -19,6 +19,9 @@ Survey
 
 6) How often would you use this product?
 
+7) Was our product easy to use?
+
+8) What were your likes and dislikes of the product?
 
 
 
