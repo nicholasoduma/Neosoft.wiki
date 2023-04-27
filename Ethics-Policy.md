@@ -1,18 +1,18 @@
 ## Core items
 
 
-1. Anticorruption Policy: This policy is followed to promote transparency, accountability and integrity and punish corrupt behavior to ensure that resources are used for intended purpose and not private gain.
+1. Anticorruption Policy: This policy is followed to promote transparency, accountability and integrity and punish corrupt behavior to ensure that resources are used for intended purpose and not private gain. We believe everyone deserves to feel good and come into work knowing that there will be no unnecessary circumstance that will impact their performance. 
 
 
-2. Ethical Leadership:  Building a healthy Neosoft community and work environment. Respecting others ideas and encouraging creative brainstorming. Answer whatever questions Neosoft consumers have about our Medical Products.
+2. Ethical Leadership:  Building a healthy Neosoft community and work environment. Respecting others ideas and encouraging creative brainstorming. Answer whatever questions Neosoft consumers have about our Medical Products. Encourage good idea and teamwork building
 
-3. Non-discrimination Policy: A healthy community is important to Neosoft. The first step to a healthy community is no discrimination. We encourage our employees to make everyone feel welcome and safe in the work environment.
+3. Non-discrimination Policy: A healthy community is important to Neosoft. The first step to a healthy community is no discrimination. We encourage our employees to make everyone feel welcome and safe in the work environment. Everyone should feel comfortable knowing that they are accepted as they are. 
 
 4. Health and safety: Keeping our work environment safe by using procedures and taking caution in order to ensure this. Proper training will be had and all employees must help to the best of their ability to prevent accidents. We have procedures in-order to prevent and clean up accidents to minimize damage.
 
-5. Innovative production: Constantly updating our products to keep up the production. Doing research to keep our Medical devices relevant to avoid "going out of fashion". Asking for feedback on what we can do as a company to continue improving our products.  
+5. Innovative production: We are constantly updating our products to keep up the production. Doing research to keep our Medical devices relevant to avoid "going out of fashion" is one of our specialties. Asking for feedback on what we can do as a company to continue improving our products. Constantly providing news about future updates for our products. 
 
-6. Confidentiality and Privacy: Our company protects personal and private information of each and every customer from being disclosed such as, personal data and financial information. Being a company for the medical field, this is one of the most important policies that we follow.
+6. Confidentiality and Privacy: Our company protects personal and private information of each and every customer from being disclosed such as, personal data and financial information. Being a company for the medical field, this is one of the most important policies that we follow. We have a unique company and the last thing we want is other companies trying to duplicate all our hard work.
 
 ## Board
 
