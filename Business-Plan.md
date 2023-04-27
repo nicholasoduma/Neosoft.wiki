@@ -28,7 +28,7 @@ Jonathan Chen majors in Computer Science. He is the chief global officer who ove
 ## Strategy
 Case study of a potential competitor
 
-In the next 3 to 5 years, Neosoft plans to grow above our competitor Biofourmis. We plan to achieve this by signing on 200 new clients by year 5, and increasing production by buying 3 new warehouses in the next 3 years, in addition to increasing our revenue by 200k each year. our team is always coming up with new products in order to improve our customer educational experience Our company differs from our competitors by going beyond traditional AI solutions by investing in more advanced development of algorithms. We have expert teams working on making our products better and more innovative.  
+In the next 3 to 5 years, Neosoft plans to grow above our competitor Biofourmis. We plan to achieve this by signing on 200 new clients by year 5, and increasing production by buying 3 new warehouses in the next 3 years, in addition to increasing our revenue by 200k each year. Our company differs from our competitors by going beyond traditional AI solutions by investing in more advanced development of algorithms. Our team is always coming up with new products in order to improve our customers educational experience. We have expert teams working on making our products better and more innovative. Our idea came from
 
 
 
