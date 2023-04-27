@@ -34,5 +34,8 @@ In the next 3 to 5 years, Neosoft plans to grow above our competitor Biofourmis.
 
 
 
+
+
+
 ## 6-word slogan
 Neosoft the Future of Learning Technology
