@@ -11,11 +11,11 @@ We have organized a co-developmental deal with another company named [Medtronic]
 we presented our product at many medical schools and have presented at many technology conferences 
 
 ## Teams (bio for each person)
-Rebecca Martinez is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings. 
+Rebecca Martinez is a full-time student and is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings. 
 
-Wahid Moyosore, a rising star in the world of technology, is a full time student majoring in computer science with passion of solving real world problems using technology. With many skills in data management, and marketing, he brings a strong technical background and a drive for innovation as chief data officer of Neosoft in order to stay proficient in the ever evolving landscape of technology.
+Wahid Moyosore, a rising star in the world of technology, is a full-time student majoring in computer science with a passion of solving real-world problems using technology. With many skills in data management, and marketing, he brings a strong technical background and a drive for innovation as chief data officer of Neosoft in order to stay proficient in the ever-evolving landscape of technology.
 
-Nick Oduma is a full time student majoring in Computer Science with a minor in Mathematics. Has a good background in research and business initiatives.
+Nick Oduma is a full-time student majoring in Computer Science with a minor in Mathematics. Has a good background in research and business initiatives.
 
 ![image](https://user-images.githubusercontent.com/76512321/234992355-7a94b3af-7422-4735-975d-03e3091460d5.png)
 
@@ -28,7 +28,7 @@ Jonathan Chen majors in Computer Science. He is the chief global officer who ove
 ## Strategy
 Case study of a potential competitor
 
-In the next 3 to 5 years, Neosoft plans to grow above our competitor Biofourmis. We plan to achieve this by signing on 200 new clients by year 5, increasing production by buying 3 new warehouses in the next 3 years, in addition to increasing our revenue by 200k each year. Our company differs from our competitors by going beyond traditional AI solutions by investing in more advanced development of algorithms. We have expert teams working on making our products better and more innovative.  
+In the next 3 to 5 years, Neosoft plans to grow above our competitor Biofourmis. We plan to achieve this by signing on 200 new clients by year 5, and increasing production by buying 3 new warehouses in the next 3 years, in addition to increasing our revenue by 200k each year. our team is always coming up with new products in order to improve our customer educational experience Our company differs from our competitors by going beyond traditional AI solutions by investing in more advanced development of algorithms. We have expert teams working on making our products better and more innovative.  
 
 
 
