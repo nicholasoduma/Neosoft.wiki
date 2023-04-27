@@ -4,3 +4,4 @@
 * [Business Plan](https://github.com/nicholasoduma/Neosoft/wiki/Business-Plan)
 * [Cultural Policy](https://github.com/nicholasoduma/Neosoft/wiki/Cultural-Policy)
 * [Ethics policy](https://github.com/nicholasoduma/Neosoft/wiki/Ethics-policy)
+* [Experimentation and Priorities](https://github.com/nicholasoduma/Neosoft/wiki/Experimentation-and-Priorities)
