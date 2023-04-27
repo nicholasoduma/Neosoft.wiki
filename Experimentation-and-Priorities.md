@@ -14,9 +14,7 @@ Survey
 
 3) Would you recommend it to your friends?
 
-4) Would you make any changes?
-
-5) Would you change anything about our product?
+4) Did you notice any problems or glitches as you were testing the product?
 
 6) How often would you use this product?
 
