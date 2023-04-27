@@ -1,6 +1,5 @@
 ## Core items
 
-- Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
 
 1. Anticorruption Policy: This policy is followed to promote transparency, accountability and integrity and punish corrupt behavior to ensure that resources are used for intended purpose and not private gain.
 
@@ -17,7 +16,6 @@
 
 ## Board
 
-- List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
 
 ### Geoff Martha - CEO of Medtronic
 Geoff Marth, the CEO of Medtronic is a leader that comes to mind of someone we'd like to have on our board. Not only is he the global leader of health technology, but he has also delivered as one of the most innovative and driven executives known from all over the world. Neosoft will benefit mostly from leaders like Martha who brings high levels of innovation for new healthcare technology.
