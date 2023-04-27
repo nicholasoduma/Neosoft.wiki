@@ -11,11 +11,11 @@ Our Idea of Neosoft came from being able to talk to other upcoming smaller compa
 This business startup has great value and impact because we are creating a line of products that provides an immersive and interactive learning environment for both medical students and healthcare professionals all over the world. With Virtual and Augmented reality, students can practice surgeries, discover various medical conditions, and learn about human anatomy in a safe and realistic environment.
 
 ## External Opportunities that exist
-example: collaborations/fundings/ meetings
+
 We have organized a co-developmental deal with another company named [Medtronic](https://www.medtronic.com/us-en/index.html) which is known for having various medical devices for healthcare. We plan to work on various joint projects of product development within the medical field to accelerate our new product line. Our partnership with Medtronic allows us to combine our resources to create innovative products to exceed customer expectations and also gain valuable knowledge, experience, and technology to our company.
 we presented our product at many medical schools and have presented at many technology conferences 
 
-## Teams (bio for each person)
+## Teams 
 Rebecca Martinez is a full-time student and is currently a second-year student at Cal State East Bay. She is pursuing a computer science degree with a minor in business administration. She is a chairperson at NeoSoft overseeing business and directing committee meetings. 
 
 Wahid Moyosore, a rising star in the world of technology, is a full-time student majoring in computer science with a passion of solving real-world problems using technology. With many skills in data management, and marketing, he brings a strong technical background and a drive for innovation as chief data officer of Neosoft in order to stay proficient in the ever-evolving landscape of technology.
