@@ -26,7 +26,11 @@ Nick Oduma is a full time student majoring in Computer Science with a minor in M
 Jonathan Chen majors in Computer Science. He is the chief global officer which oversees and is responsible for leading the planning and execution of strategic internationalization initiatives.
 
 ## Strategy
-Case study of a potential competitor 
+Case study of a potential competitor
+1 - Sign on 100 new clients 
+2- increase our revenue by 300k
+3- increase production by buying 3 new warhouse
+
 
 
 
