@@ -32,7 +32,8 @@ Nick Oduma is a full-time student majoring in Computer Science with a minor in M
 
 
 Jonathan Chen majors in Computer Science. He is the chief global officer who oversees and is responsible for leading the planning and execution of strategic internationalization initiatives.
-![image]()
+![image](https://user-images.githubusercontent.com/123527958/235256116-979a5039-d68d-499c-acd2-2408650a73bc.png)
+)
 ## Strategy
 
 In the next 3 to 5 years, Neosoft plans to grow above our competitor Biofourmis. We plan to achieve this by signing on 200 new clients by year 5, and increasing production by buying 3 new warehouses in the next 3 years, in addition to increasing our revenue by 200k each year. Our company differs from our competitors by going beyond traditional AI solutions by investing in more advanced development of algorithms. Our team is always coming up with new products in order to improve our customers educational experience. We have expert teams working on making our products better and more innovative.
