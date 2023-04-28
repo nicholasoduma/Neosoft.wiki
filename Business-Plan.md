@@ -23,7 +23,7 @@ Wahid Moyosore, a rising star in the world of technology, is a full-time student
 
 ![](https://github.com/nicholasoduma/Neosoft/blob/main/wiki_images/Bioimage.png)
 
-Nick Oduma is a full-time student majoring in Computer Science with a minor in Mathematics. Has a good background in research and business initiatives.
+ Nick Oduma is a full-time student majoring in Computer Science with a minor in Mathematics. He serves as the Chair for research . He has a phenomenal background in research and business initiatives.
 
 ![image](https://user-images.githubusercontent.com/76512321/234992355-7a94b3af-7422-4735-975d-03e3091460d5.png)
 
