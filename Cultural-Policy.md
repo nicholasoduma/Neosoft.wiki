@@ -16,7 +16,7 @@ Considerate: Satisfaction is always sought after in our clients
 ##  Motivation  
 
 
-We Love to be able to create for our customers and make their lives more convenient. In addition, we love having a safe and non-judgmental environment to work in. Our employees' mental health is very important to us. We would hate for our company to cause any damage to anyone. Whether it be people within the company or our customers. Here at Neosoft, we are dedicated to making the best for our customers. we enjoy bringing joy and innovation to classrooms. We hope Having these extra tools to learn and grow will inspire more people to further their education and be more motivated to study. We believe that there is always something to learn. Through Knowledge and learning, there is growth. Here at Neosoft, you are never done learning. 
+We Love to be able to create for our customers and make their lives more convenient. In addition, we love having a safe and non-judgmental environment to work in. Our employees' mental health is very important to us. We would hate for our company to cause any damage to anyone. Whether it be people within the company or our customers. Here at Neosoft, we are dedicated to making the best for our customers. We enjoy bringing joy and innovation to classrooms. We hope Having these extra tools to learn and grow will inspire more people to further their education and be more motivated to study. We believe that there is always something to learn. Through Knowledge and learning, there is growth. Here at Neosoft, you are never done learning. 
 
 ## Neosoft Company Culture Summary
 
