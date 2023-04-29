@@ -26,14 +26,14 @@ Wahid Moyosore, a rising star in the world of technology, is a full-time student
 
  Nick Oduma is a full-time student majoring in Computer Science with a minor in Mathematics. He serves as the Chair for research . He has a phenomenal background in research and business initiatives.
 
-![image](https://user-images.githubusercontent.com/76512321/234992355-7a94b3af-7422-4735-975d-03e3091460d5.png)
+<img src="https://user-images.githubusercontent.com/76512321/234992355-7a94b3af-7422-4735-975d-03e3091460d5.png" width=200 height=300>
 
 
 
 
 
 Jonathan Chen majors in Computer Science. He is the chief global officer who oversees and is responsible for leading the planning and execution of strategic internationalization initiatives.
-![image](https://user-images.githubusercontent.com/123527958/235256116-979a5039-d68d-499c-acd2-2408650a73bc.png)
+<img src="https://user-images.githubusercontent.com/123527958/235256116-979a5039-d68d-499c-acd2-2408650a73bc.png" width=200 height=300>
 
 
 ## Strategy
