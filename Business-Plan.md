@@ -32,7 +32,7 @@ Wahid Moyosore, a rising star in the world of technology, is a full-time student
 
 
 
-Jonathan Chen majors in Computer Science. He is the chief global officer who oversees and is responsible for leading the planning and execution of strategic internationalization initiatives.
+Jonathan Chen majors in Computer Science. He is the chief global officer who is responsible for leading the planning and execution of strategic internationalization initiatives.
 
 <img src="https://user-images.githubusercontent.com/123527958/235256116-979a5039-d68d-499c-acd2-2408650a73bc.png" width=300 height=300>
 
