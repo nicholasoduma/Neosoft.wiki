@@ -4,7 +4,7 @@
 
 ### Our Goal
 
-We are Neosoft, a company dedicated to developing technology that helps with learning and furthering careers. Our goals for this company are to expand and develop cutting-edge learning equipment. We have created VR learning tools for people in Medicine. We believe that learning and developing skills can go far beyond just the classroom and can now be practiced at home, things that were impossible before. like Practicing surgery in your living room or studying the human body while actively looking inside the human body are now possible with our VR set.
+We are Neosoft, a company dedicated to developing technology that helps with learning and furthering careers. Our goals for this company are to expand and develop cutting-edge learning equipment. We have created VR learning tools for people in Medicine. We believe that learning and developing skills can go far beyond just the classroom and can now be practiced at home, things that were impossible before like practicing surgery in your living room or studying the human body while actively looking inside the human body are now possible with our VR set.
 ### Our Idea
 Our Idea of Neosoft came from being able to talk to other upcoming smaller companies that were presenting their product at the International Consumer Electronics Show that took place in Las Vegas in January of 2023. The show had many different companies that had their own unique styles targeting different niches of Mixed, Augmented, and Virtual Reality production. 
 ### Our Impact
